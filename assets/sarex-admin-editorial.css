@@ -1,56 +1,12 @@
-/* SAREX BD | unified admin workspace */
+/* SAREX BD | admin preview redesign | presentation only */
 :root{--gold:#C9A77C;--bg:#111111;--card:#1b1917;--card2:#24211e;--line:rgba(201,167,124,.22);--text:#F3E9DA;--muted:#aa9e90;--err:#d66b64}
 html,body{background:var(--bg);color:var(--text);font-family:"Hind Siliguri",system-ui,sans-serif}
-.login{background:radial-gradient(ellipse at 50% 0%,#30261b 0%,#111 58%);padding:22px}
-.login-box{max-width:440px;background:#1b1917;border:1px solid var(--line);padding:clamp(22px,5vw,38px);box-shadow:0 24px 70px rgba(0,0,0,.35)}
-.login-logo{margin-bottom:28px}
-.crown{display:none}
-.lname{font-family:"Cormorant Garamond",Georgia,serif;font-size:36px;letter-spacing:5px;color:var(--gold);font-weight:700}
-.lname span{color:var(--text)}
-.lsub{color:#b8a895;letter-spacing:3px}
-.top{background:rgba(17,17,17,.97);border-bottom:1px solid var(--line);padding:12px clamp(12px,3vw,28px);box-shadow:0 8px 26px rgba(0,0,0,.2)}
-.brand{gap:12px}
-.mark{background:#292219!important;color:var(--gold)!important;border:1px solid var(--line)!important;border-radius:2px!important}
-.top .brand strong,.top .brand b{color:var(--gold)}
-.iconbtn{background:#211e1a;border:1px solid var(--line);border-radius:3px;color:var(--text)}
-main{max-width:1500px;margin:auto;padding:clamp(14px,3vw,30px)}
-.card,.preview,.item{background:#1b1917;border:1px solid var(--line);border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
-.card{padding:clamp(16px,2.5vw,24px);margin-bottom:16px}
-.card.welcome{background:linear-gradient(120deg,#211d18,#171513);border-color:rgba(201,167,124,.35)}
-h2,h3,.pagehead h2{color:var(--gold);font-family:"Cormorant Garamond","Hind Siliguri",serif}
-h2{font-size:28px}
-h3{font-size:19px}
-.pagehead{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px}
-.pagehead h2{font-size:30px}
-.btn{background:var(--gold);color:#171513;border:1px solid var(--gold);border-radius:2px;font-weight:700;min-height:42px;padding:10px 16px}
-.btn:hover{filter:brightness(1.07)}
-.btn.dark,.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
-.btn.danger{background:#542b27;color:#f7e9e5;border-color:#75413b}
-.btnrow{gap:9px}
-.badge{border-radius:2px}
-.badge.warn{background:#55402a;color:#f3dfc2}
-.chips{gap:8px}
-.chip{background:#211e1a;color:#e7dccd;border:1px solid var(--line);border-radius:2px;padding:8px 12px}
-.chip.active,.chip.on{background:var(--gold);color:#171513;border-color:var(--gold)}
-input,select,textarea{background:#111;color:var(--text);border:1px solid #514437;border-radius:2px;min-height:42px}
-input:focus,select:focus,textarea:focus{outline:2px solid rgba(201,167,124,.35);border-color:var(--gold)}
-input::placeholder,textarea::placeholder{color:#81766a}
-label{color:#d9cdbd}
-.check input{accent-color:var(--gold)}
-.preview,.item{background:#211e1a;border-radius:3px}
-table{border-color:var(--line)}
-th{color:var(--gold)}
-td,th{border-bottom:1px solid var(--line)}
-.toast{background:#2b241d;color:var(--text);border:1px solid var(--gold);border-radius:3px}
-#scrim{background:rgba(0,0,0,.72)}
-@media(max-width:640px){
- main{padding:12px}
- .top{padding:9px 11px}
- .card{padding:15px;margin-bottom:12px}
- .login-box{padding:22px}
- .statgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .pagehead{align-items:flex-start;gap:10px}
- .pagehead h2{font-size:25px}
- .btnrow .btn{flex:1 1 auto}
- input,select,textarea{font-size:16px}
-}
+.login{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#3b2d20 0%,#17130f 42%,#111 75%);padding:22px;display:grid;place-items:center}
+.login-box{width:min(100%,460px);background:#1b1917;border:1px solid var(--line);padding:clamp(24px,5vw,42px);box-shadow:0 28px 90px rgba(0,0,0,.42)}
+.crown{display:none}.lname{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;letter-spacing:5px;color:var(--gold);font-weight:700}.lname span{color:var(--text)}.lsub{color:#b8a895;letter-spacing:3px}
+.top{background:rgba(17,17,17,.97);border-bottom:1px solid var(--line);padding:13px clamp(14px,3vw,34px);box-shadow:0 8px 26px rgba(0,0,0,.22)}.brand{gap:12px}.mark{background:#292219!important;color:var(--gold)!important;border:1px solid var(--line)!important;border-radius:3px!important}.top .brand strong,.top .brand b{color:var(--gold)}
+.iconbtn{background:#211e1a;border:1px solid var(--line);border-radius:3px;color:var(--text)}main{max-width:1440px;margin:auto;padding:clamp(14px,3vw,34px)}.view{animation:fade .2s ease}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+.pagehead{margin-bottom:18px}.pagehead h1,.pagehead h2{color:var(--text);font-family:"Cormorant Garamond",serif}.card{background:var(--card);border:1px solid var(--line);border-radius:5px;box-shadow:0 10px 28px rgba(0,0,0,.14)}.statgrid{gap:12px}.statgrid .card,.statgrid>div{border:1px solid var(--line);background:linear-gradient(145deg,#211e1a,#171512);border-radius:4px}.statgrid b,.statgrid strong{color:var(--gold)}.btn{border-radius:3px;background:var(--gold);color:#111;border:1px solid var(--gold);font-weight:700}.btn.dark,.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}.btn.danger{background:#4a2421;color:#f4d7d2;border-color:#75403a}
+input,select,textarea{background:#141210!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:3px!important}input:focus,select:focus,textarea:focus{border-color:var(--gold)!important;outline:none}.chips{gap:7px}.chips button,.chips .chip{border:1px solid var(--line);background:#211e1a;color:var(--muted);border-radius:3px}.chips .on,.chips button.active{background:var(--gold);color:#111;border-color:var(--gold)}
+#prodList>*,#orderList>*,#custList>*,#revList>*{border:1px solid var(--line);background:#191714;border-radius:4px;margin:9px 0;padding:13px}.welcome{background:linear-gradient(120deg,#2b241b,#191714 65%);border-color:var(--line)}.sub{color:var(--muted)}.hidden{display:none!important}
+@media(min-width:900px){.statgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
