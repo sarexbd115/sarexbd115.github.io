@@ -1,0 +1,54 @@
+/* SAREX BD admin editorial luxury theme - presentation only */
+:root{--gold:#C9A77C;--bg:#111111;--card:#1b1917;--line:rgba(201,167,124,.24);--paper:#F3E9DA;--muted:#aa9e90}
+body{background:#111;color:var(--paper);font-family:"Hind Siliguri",system-ui,sans-serif}
+.login{background:radial-gradient(ellipse at 50% 0%,#29221b 0%,#111 62%);padding:22px}
+.login-box{background:#1b1917;border:1px solid var(--line);border-radius:3px;box-shadow:0 24px 70px rgba(0,0,0,.4);max-width:430px;padding:30px}
+.login-logo .lsub{color:var(--gold);letter-spacing:.22em;font-size:11px}
+.login label{color:#d9cdbd}
+.top{background:#171513;border-bottom:1px solid var(--line);box-shadow:0 8px 26px rgba(0,0,0,.22)}
+.top .brand b,.brand b{color:var(--gold);letter-spacing:.12em}
+.top .brand small,.brand small{color:#b8ab9b}
+.iconbtn{border:1px solid var(--line);border-radius:3px;color:var(--paper);background:#211e1a}
+#drawer{background:#191715;border-right:1px solid var(--line);box-shadow:18px 0 50px rgba(0,0,0,.35)}
+#drawer>a{color:#e8ddce;border-bottom:1px solid rgba(201,167,124,.1);padding:13px 15px}
+#drawer>a:hover,#drawer>a:focus{background:#30271f;color:var(--gold)}
+main{max-width:1500px;margin:0 auto;padding:clamp(16px,3vw,34px)}
+main h2,main h3{color:var(--paper);font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+main h2{font-size:clamp(25px,3vw,34px)}
+main h3{font-size:23px;margin:25px 0 12px}
+.card{background:linear-gradient(145deg,#211e1a,#191715);border:1px solid var(--line);border-radius:3px;box-shadow:0 12px 30px rgba(0,0,0,.13);padding:18px}
+.welcome{border-left:3px solid var(--gold);padding:22px}
+.welcome>b,.welcome b{color:var(--gold);font-size:20px}
+.sub,.meta,.muted{color:#aa9e90}
+.statgrid{gap:14px}
+.sc{background:#211e1a;border:1px solid var(--line);border-radius:3px;padding:18px}
+.sc b,.sc strong{color:var(--gold)}
+.btn{background:var(--gold);color:#171513;border:1px solid var(--gold);border-radius:2px;font-weight:700;box-shadow:none}
+.btn:hover{background:#b9956b;border-color:#b9956b}
+.btn.dark{background:transparent;color:var(--paper);border-color:#80684e}
+.btn.dark:hover{background:#33291f;color:var(--gold)}
+.btn.danger{background:#7f3832;border-color:#7f3832;color:#fff}
+.btnrow{gap:10px}
+label{color:#d8cbbb;font-weight:600}
+input,select,textarea{background:#111;color:var(--paper);border:1px solid #514536;border-radius:2px;padding:11px 12px;min-height:42px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(201,167,124,.35);border-color:var(--gold)}
+input::placeholder,textarea::placeholder{color:#81766a}
+.check input{accent-color:var(--gold)}
+.pagehead{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.pagehead h2{color:var(--gold)}
+.chips{gap:8px}
+.chip{background:#211e1a;color:#e7dccd;border:1px solid var(--line);border-radius:2px}
+.chip.active,.chip.on{background:var(--gold);color:#171513;border-color:var(--gold)}
+.preview,.item{background:#211e1a;border:1px solid var(--line);border-radius:3px}
+.badge{border-radius:2px}
+.toast{background:#2b241d;color:var(--paper);border:1px solid var(--gold);border-radius:3px}
+#scrim{background:rgba(0,0,0,.68)}
+table{border-color:var(--line)}
+@media(max-width:640px){
+ main{padding:14px}
+ .login-box{padding:22px}
+ .statgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pagehead{align-items:center;gap:10px}
+ .btnrow .btn{flex:1 1 auto}
+ input,select,textarea{font-size:16px}
+}
