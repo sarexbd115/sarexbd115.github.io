@@ -1,12 +1,15 @@
-/* SAREX BD | admin preview redesign | presentation only */
-:root{--gold:#C9A77C;--bg:#111111;--card:#1b1917;--card2:#24211e;--line:rgba(201,167,124,.22);--text:#F3E9DA;--muted:#aa9e90;--err:#d66b64}
-html,body{background:var(--bg);color:var(--text);font-family:"Hind Siliguri",system-ui,sans-serif}
-.login{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#3b2d20 0%,#17130f 42%,#111 75%);padding:22px;display:grid;place-items:center}
-.login-box{width:min(100%,460px);background:#1b1917;border:1px solid var(--line);padding:clamp(24px,5vw,42px);box-shadow:0 28px 90px rgba(0,0,0,.42)}
-.crown{display:none}.lname{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;letter-spacing:5px;color:var(--gold);font-weight:700}.lname span{color:var(--text)}.lsub{color:#b8a895;letter-spacing:3px}
-.top{background:rgba(17,17,17,.97);border-bottom:1px solid var(--line);padding:13px clamp(14px,3vw,34px);box-shadow:0 8px 26px rgba(0,0,0,.22)}.brand{gap:12px}.mark{background:#292219!important;color:var(--gold)!important;border:1px solid var(--line)!important;border-radius:3px!important}.top .brand strong,.top .brand b{color:var(--gold)}
-.iconbtn{background:#211e1a;border:1px solid var(--line);border-radius:3px;color:var(--text)}main{max-width:1440px;margin:auto;padding:clamp(14px,3vw,34px)}.view{animation:fade .2s ease}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
-.pagehead{margin-bottom:18px}.pagehead h1,.pagehead h2{color:var(--text);font-family:"Cormorant Garamond",serif}.card{background:var(--card);border:1px solid var(--line);border-radius:5px;box-shadow:0 10px 28px rgba(0,0,0,.14)}.statgrid{gap:12px}.statgrid .card,.statgrid>div{border:1px solid var(--line);background:linear-gradient(145deg,#211e1a,#171512);border-radius:4px}.statgrid b,.statgrid strong{color:var(--gold)}.btn{border-radius:3px;background:var(--gold);color:#111;border:1px solid var(--gold);font-weight:700}.btn.dark,.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}.btn.danger{background:#4a2421;color:#f4d7d2;border-color:#75403a}
-input,select,textarea{background:#141210!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:3px!important}input:focus,select:focus,textarea:focus{border-color:var(--gold)!important;outline:none}.chips{gap:7px}.chips button,.chips .chip{border:1px solid var(--line);background:#211e1a;color:var(--muted);border-radius:3px}.chips .on,.chips button.active{background:var(--gold);color:#111;border-color:var(--gold)}
-#prodList>*,#orderList>*,#custList>*,#revList>*{border:1px solid var(--line);background:#191714;border-radius:4px;margin:9px 0;padding:13px}.welcome{background:linear-gradient(120deg,#2b241b,#191714 65%);border-color:var(--line)}.sub{color:var(--muted)}.hidden{display:none!important}
-@media(min-width:900px){.statgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* SAREX BD | clean warm admin workspace | presentation layer only */
+:root{--gold:#9a6b3e;--bg:#f4eee5;--card:#fffaf3;--card2:#f0e6d9;--line:#dfcfbb;--text:#211b15;--muted:#76695d;--err:#b9473e}
+html,body{background:var(--bg)!important;color:var(--text)!important;font-family:"Hind Siliguri",system-ui,sans-serif}
+.login{min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#e7d4bc 0%,#f4eee5 60%,#eee4d7 100%)!important;padding:22px;display:grid;place-items:center}
+.login-box{width:min(100%,460px);background:var(--card)!important;border:1px solid var(--line)!important;border-radius:16px!important;padding:clamp(24px,5vw,42px);box-shadow:0 24px 70px rgba(76,51,28,.12)!important}
+.crown{display:none}.lname{font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;letter-spacing:4px;color:var(--gold)!important;font-weight:700}.lname span{color:var(--text)!important}.lsub{color:var(--muted)!important;letter-spacing:2px}
+.top{background:rgba(255,250,243,.97)!important;border-bottom:1px solid var(--line)!important;padding:13px clamp(14px,3vw,34px);box-shadow:0 6px 22px rgba(76,51,28,.06)}
+.brand{gap:12px}.mark{background:#efe1cf!important;color:var(--gold)!important;border:1px solid var(--line)!important;border-radius:10px!important}.top .brand strong,.top .brand b{color:var(--gold)!important}
+.iconbtn{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:9px!important;color:var(--text)!important}
+main{max-width:1480px;margin:auto;padding:clamp(14px,3vw,34px)}
+.view{animation:fade .2s ease}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+.pagehead{margin-bottom:18px}.pagehead h1,.pagehead h2{color:var(--text)!important;font-family:"Cormorant Garamond",Georgia,serif}
+.card{background:var(--card)!important;border:1px solid var(--line)!important;border-radius:13px!important;box-shadow:0 8px 26px rgba(76,51,28,.05)!important;color:var(--text)!important}
+.statgrid{gap:12px}.statgrid .card,.statgrid>div{border:1px solid var(--line)!important;background:linear-gradient(145deg,#fffaf3,#f3e9dc)!important;border-radius:12px!important}
+button,.btn{border-radius:9px!important}input,select,textarea{background:#fffdf9!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:8px!important}
